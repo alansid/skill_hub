@@ -33,3 +33,4 @@ Thumbs.db
 
 # Local config (has secrets)
 backend/src/main/resources/application-local.yml
+.aigile/
